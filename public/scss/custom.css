@@ -83,3 +83,6 @@ content figure {
   padding: 2px 10px;
   border-radius: 4px;
   text-transform: capitalize; }
+
+.links-content > h2 {
+  font-size: calc(1em + 2px); }

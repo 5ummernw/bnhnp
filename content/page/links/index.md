@@ -14,7 +14,12 @@ menu:
 comments: false
 ---
 （本页建设中2026/11/8）
-推荐的网站：
+
+## 🤝 友情链接
+
+- [日々精進](https://arayr.com)：让我决心制作自己的网站的博客
+
+## 🌐 推荐的网站
 
 - [TOKYO ART BASE](https://www.tokyoartbeat.com) ：日本的展览信息汇总网站，有日文和英文版。
 

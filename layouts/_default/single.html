@@ -14,7 +14,7 @@
 {{ end }}
 {{ end }} 
 
-<content{{ if eq .Section "post" }} class="post-content"{{ else if eq .RelPermalink "/about/" }} class="about-content"{{ end }}> {{ .Content }} </content>
+<content{{ if eq .Section "post" }} class="post-content"{{ else if eq .RelPermalink "/about/" }} class="about-content"{{ else if eq .RelPermalink "/links/" }} class="links-content"{{ end }}> {{ .Content }} </content>
 {{ if eq .Section "post" }}{{ partial "post-images.html" . }}{{ end }}
 
 <p>
